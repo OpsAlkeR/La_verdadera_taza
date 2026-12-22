@@ -1,0 +1,340 @@
+body {
+    background: #000000;
+    margin: 0;
+    /* Borra el display: flex, justify-content y align-items de aquí para que no muevan todo lo demás */
+}
+
+.superior {
+    color: #fafafa;
+    background: #cbaa71;
+    font-size: 32px;
+    align-items: center;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.superior:hover .til {
+    color: #000000;
+}
+
+.superior2 {
+    color: #fafafa;
+    background: #cbaa71;
+    font-size: 32px;
+    align-items: center;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.superior2:hover {
+    color: #000000;
+}
+
+.txt {
+    color: #fafafa;
+    translate: 10px;
+    font-size: 32px;
+    max-width: 250px;
+}
+
+.txt:hover .destacada {
+    color: #cbaa71;
+}
+
+input[type="text"], input[type="password"] {
+    width: 100%; /* Ocuparán todo el ancho disponible dentro de la caja */
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+}
+
+
+.caja-menu {
+    transition: box-shadow 0.3s ease-in-out, transform 0.2s ease;
+}
+
+
+.caja-menu:hover {
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.8),
+                0 0 35px rgba(203, 170, 113, 0.6),
+                0 0 65px rgba(203, 170, 113, 0.4);
+}
+
+.img {
+    height: 400px;
+    translate: 1230px;
+    position: absolute;
+    top: 160px;
+    border-top-left-radius: 120%;
+}
+
+.line2 {
+    margin-top: 220px; 
+}
+.grano {
+    height: 180px;
+    position: absolute;
+    translate: 10px;
+    border-top-right-radius: 55%;
+}
+
+.p1 {
+    color: #fafafa;
+}
+
+.link {
+    color: #cbaa71;
+}
+/* Reemplaza o ajusta esto con el nombre de la clase que uses para la imagen de la derecha */
+.derecha { 
+    position: absolute;
+    right: 0;            /* La pega completamente al borde derecho de la pantalla */
+    top: 145px;          /* A la misma altura de las líneas divisorias */
+    width: 300px;        /* Ajusta el ancho para que no quede gigante */
+    height: auto;
+    border-top-left-radius: 150px; /* Si tiene la curva característica que se ve en tu diseño */
+    border-bottom-left-radius: 150px;
+}
+
+/* Línea dorada de punta a punta */
+.linea-inferior {
+    position: absolute;
+    top: 600px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: #cbaa71;
+    border: none;
+    z-index: 5;
+}
+/* Busca la clase donde tienes las redes (por ejemplo .up o el contenedor de redes) y colócale esto: */
+.upo {
+    position: absolute;
+    top: 625px;           /* Debajo de la línea inferior */
+    left: 50%;            
+    transform: translateX(-50%); 
+    text-align: center;   
+    width: 100%;
+    max-width: 600px;     
+    z-index: 6;
+}
+
+.texto-redes-titulo {
+    color: #cbaa71;       /* Dorado llamativo */
+    font-size: 24px;      /* Texto grande y accesible para lectura fácil */
+    font-weight: bold;
+    margin: 0 0 8px 0;
+}
+
+.texto-redes-sub {
+    color: #fafafa;
+    font-size: 18px;      /* Subtítulo grande y cómodo a la vista */
+    margin: 0 0 15px 0;
+}
+
+.iconos-redes a {
+    color: #fafafa;         /* Blancos por defecto */
+    font-size: 34px;        
+    text-decoration: none;
+    padding: 10px;          /* Espacio para que luzca el círculo */
+    border-radius: 50%;     /* Los vuelve circulares */
+    transition: all 0.3s ease; 
+}
+
+/* Al pasar el mouse: ícono negro y fondo dorado */
+.iconos-redes a:hover {
+    color: #000000;         
+    background-color: #cbaa71; 
+}
+
+/* Título de registro dorado y centrado */
+.titulo-registro {
+    color: #cbaa71;
+    text-align: center;
+    width: 100%;
+}
+
+/* Centrar los elementos del formulario de registro */
+.caja-menu {
+    position: absolute;
+    top: 150px;          /* Sube o baja este número (ej. 175px o 185px) hasta que quede exactamente en todo el centro vertical */
+    left: 50%;           
+    transform: translateX(-50%); 
+    
+    width: 320px;        /* Un ancho cómodo para que no invada los lados */
+    background-color: #121212;
+    border: 2px solid #cbaa71;
+    padding: 25px;
+    border-radius: 10px;
+    color: #fafafa;
+    font-size: 18px;
+    box-sizing: border-box;
+    z-index: 10;         
+}
+
+.caja-menu input {
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+}
+.caja-menu form {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra los campos horizontalmente */
+    text-align: center;
+}
+
+.caja-menu label {
+    text-align: center;
+    width: 100%;
+}
+
+.caja-menu input {
+    width: 80%;
+    padding: 9px;
+    margin-top: 3px;
+    margin-bottom: 15px;
+    box-sizing: border-box;
+    text-align: center; /* Para que lo que escriba el usuario quede centrado */
+}
+
+/* --- BURBUJAS IZQUIERDAS (En diagonal) --- */
+.burbuja-izq-arriba {
+    position: absolute;
+    top: 220px;
+    left: 210px;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #cbaa71;
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.4);
+    z-index: 2;
+}
+
+.burbuja-izq-abajo {
+    position: absolute;
+    top: 480px;
+    left: 90px; /* Desplazada a la derecha para armar la diagonal */
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #cbaa71;
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.4);
+    z-index: 2;
+    background-color: #121212;
+}
+
+/* --- BURBUJAS DERECHAS (En diagonal) --- */
+.burbuja-der-arriba {
+    position: absolute;
+    top: 220px;
+    right: 210px;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #cbaa71;
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.4);
+    z-index: 2;
+}
+
+.burbuja-der-abajo {
+    position: absolute;
+    top: 480px;
+    right: 90px; /* Desplazada a la izquierda para armar la diagonal simétrica */
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #cbaa71;
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.4);
+    z-index: 2;
+    background-color: #121212;
+}
+
+/* --- BANNERS VERTICALES (En el espacio sobrante entre burbujas y registro) --- */
+.banner-vertical-izq {
+    position: absolute;
+    top: 450px;
+    left: 435px; /* Espacio exacto entre las burbujas izquierdas y la caja del centro */
+    width: 185px;
+    height: 375px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #cbaa71;
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.3);
+    z-index: 2;
+    background-color: #121212;
+}
+
+.banner-vertical-der {
+    position: absolute;
+    top: 450px;
+    right: 435px; /* Espacio exacto entre la caja del centro y las burbujas derechas */
+    width: 185px;
+    height: 375px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #cbaa71;
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.3);
+    z-index: 2;
+    background-color: #121212;
+}
+
+.banner-vertical-der {
+    transition: box-shadow 0.1s ease-in-out, transform 0.1s ease;
+}
+.banner-vertical-der:hover {
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.6),
+                0 0 35px rgba(203, 170, 113, 0.4),
+                0 0 65px rgba(203, 170, 113, 0.2);
+}
+
+.banner-vertical-izq {
+    transition: box-shadow 0.1s ease-in-out, transform 0.1s ease;
+}
+.banner-vertical-izq:hover {
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.6),
+                0 0 35px rgba(203, 170, 113, 0.4),
+                0 0 65px rgba(203, 170, 113, 0.2);
+}
+
+.burbuja-der-abajo {
+    transition: box-shadow 0.1s ease-in-out, transform 0.1s ease;
+}
+.burbuja-der-abajo:hover {
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.6),
+                0 0 35px rgba(203, 170, 113, 0.4),
+                0 0 65px rgba(203, 170, 113, 0.2);
+}
+
+.burbuja-der-arriba {
+    transition: box-shadow 0.1s ease-in-out, transform 0.1s ease;
+}
+.burbuja-der-arriba:hover {
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.6),
+                0 0 35px rgba(203, 170, 113, 0.4),
+                0 0 65px rgba(203, 170, 113, 0.2);
+}
+
+.burbuja-izq-abajo {
+    transition: box-shadow 0.1s ease-in-out, transform 0.1s ease;
+}
+.burbuja-izq-abajo:hover {
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.6),
+                0 0 35px rgba(203, 170, 113, 0.4),
+                0 0 65px rgba(203, 170, 113, 0.2);
+}
+
+.burbuja-izq-arriba {
+    transition: box-shadow 0.1s ease-in-out, transform 0.1s ease;
+}
+.burbuja-izq-arriba:hover {
+    box-shadow: 0 0 15px rgba(203, 170, 113, 0.6),
+                0 0 35px rgba(203, 170, 113, 0.4),
+                0 0 65px rgba(203, 170, 113, 0.2);
+}
