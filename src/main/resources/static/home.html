@@ -1,15 +1,18 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio | La verdadera taza</title>
     <link rel="stylesheet" href="home.css">
 </head>
+
 <body>
+
     <header>
         <span>
-            <img class="logo1" src="Imagenes/logo1.jpeg" alt="logo1">
+            <img id="logo-principal" class="logo1" src="Imagenes/logo1.jpeg" alt="logo1">
         </span>
         <form class="buscador">
             <input type="text" placeholder="Buscar...">
@@ -22,11 +25,41 @@
         </nav>
         <button class="salir">cerrar sesion</button>
     </header>
-    <main>
 
+    <main>
+        <aside>
+            <p>aquí va un texto corto</p>
+            <button id="btn-tema" class="btn-tema" type="button">
+                Modo claro
+            </button>
+        </aside>
+        <section class="area-novedades">
+
+            <header class="titulo-novedades">
+                <h2>Entérate de las verdaderas novedades.</h2>
+            </header>
+
+            <section class="feed-novedades" aria-label="Publicaciones y avisos recientes">
+                <article class="publicacion">
+                    <time datetime="2026-12-25" class="fecha">25 de diciembre, 2026</time>
+                    <h3>¡Nuevo lote de café de origen!</h3>
+                    <p>Llegó nuestra cosecha especial de temporada. Notas dulces a caramelo y cacao. ¡Pásate por la
+                        barra a probarlo!</p>
+                </article>
+
+                <article class="publicacion">
+                    <time datetime="2026-12-20" class="fecha">20 de diciembre, 2026</time>
+                    <h3>Aviso de horarios festivos</h3>
+                    <p>Este fin de semana estaremos atendiendo en horario extendido para que disfrutes tu taza sin
+                        afanes.</p>
+                </article>
+            </section>
+        </section>
     </main>
     <footer>
-
+        <p>© 2026 La Verdadera Taza. Todos los derechos reservados.</p>
     </footer>
+    <script src="TemaClaro.js"></script>
 </body>
+
 </html>
