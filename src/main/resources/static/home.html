@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Inicio | La verdadera taza</title>
-    <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="css/home.css">
+    <script src="js/vigilante.js"></script>
 </head>
 
 <body>
@@ -27,39 +28,49 @@
     </header>
 
     <main>
-        <aside>
+        <aside class="aside-izquierdo">
             <p>aquí va un texto corto</p>
             <button id="btn-tema" class="btn-tema" type="button">
                 Modo claro
             </button>
         </aside>
         <section class="area-novedades">
-
             <header class="titulo-novedades">
                 <h2>Entérate de las verdaderas novedades.</h2>
             </header>
+            <section class="contenido-novedades">
+                <section class="feed-novedades" aria-label="Publicaciones y avisos recientes">
+                    <article class="publicacion" data-imagen="Imagenes/taza 1.jpg">
+                        <time datetime="2026-12-25" class="fecha">25 de diciembre, 2026</time>
+                        <h3>¡Nuevo lote de café de origen!</h3>
+                        <p>Llegó nuestra cosecha especial de temporada. Notas dulces a caramelo y cacao. ¡Pásate por la
+                            barra a probarlo!</p>
+                        <button type="button" class="btn-like" aria-label="Me gusta">
+                            <span class="corazon">♡</span>
+                            <span class="contador-likes">0</span>
+                        </button>
+                    </article>
 
-            <section class="feed-novedades" aria-label="Publicaciones y avisos recientes">
-                <article class="publicacion">
-                    <time datetime="2026-12-25" class="fecha">25 de diciembre, 2026</time>
-                    <h3>¡Nuevo lote de café de origen!</h3>
-                    <p>Llegó nuestra cosecha especial de temporada. Notas dulces a caramelo y cacao. ¡Pásate por la
-                        barra a probarlo!</p>
-                </article>
+                    <article class="publicacion" data-imagen="">
+                        <time datetime="2026-12-20" class="fecha">20 de diciembre, 2026</time>
+                        <h3>Aviso de horarios festivos</h3>
+                        <p>Este fin de semana estaremos atendiendo en horario extendido para que disfrutes tu taza sin
+                            afanes.</p>
+                    </article>
+                </section>
 
-                <article class="publicacion">
-                    <time datetime="2026-12-20" class="fecha">20 de diciembre, 2026</time>
-                    <h3>Aviso de horarios festivos</h3>
-                    <p>Este fin de semana estaremos atendiendo en horario extendido para que disfrutes tu taza sin
-                        afanes.</p>
-                </article>
+                <aside class="panel-imagen" id="panel-imagen">
+                    <p id="mensaje-imagen">Selecciona una novedad para ver su imagen.</p>
+                    <img id="imagen-preview" src="" alt="Vista previa de la publicación" class="oculto">
+                </aside>
             </section>
         </section>
     </main>
     <footer>
         <p>© 2026 La Verdadera Taza. Todos los derechos reservados.</p>
     </footer>
-    <script src="TemaClaro.js"></script>
+    <script src="js/TemaClaro.js"></script>
+    <script src="js/novedades.js"></script>
 </body>
 
 </html>
