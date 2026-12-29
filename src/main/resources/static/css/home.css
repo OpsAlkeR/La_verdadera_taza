@@ -111,7 +111,7 @@ main {
   align-items: stretch;
   overflow: hidden;
 
-  aside {
+  .aside-izquierdo {
     flex: 0 0 220px;
     height: 100%;
     border-right: 2px solid var(--dorado);
@@ -144,7 +144,6 @@ main {
   }
 
   .feed-novedades {
-    flex: 1;
     width: 100%;
     background-color: var(--bg-caja);
     border: 1.5px solid var(--dorado);
@@ -196,6 +195,68 @@ main {
   .feed-novedades::-webkit-scrollbar-thumb {
     background-color: var(--dorado);
     border-radius: 4px;
+  }
+  .contenido-novedades {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    transition: all 0.35s ease;
+    gap: 0;
+  }
+  .feed-novedades {
+    width: 100%;
+    transition: width 0.35s ease;
+  }
+  .panel-imagen {
+    width: 0;
+    opacity: 0;
+    overflow: hidden;
+    padding: 0;
+    border-left: 1px solid transparent;
+    transition: width 0.35s ease, opacity 0.3s ease, padding 0.35s ease;
+  }
+  .contenido-novedades.con-imagen .feed-novedades {
+    width: 68%;
+    padding-right: 16px;
+  }
+  .contenido-novedades.con-imagen .panel-imagen {
+    width: 32%;
+    opacity: 1;
+    padding-left: 16px;
+    border-left: 1px solid rgba(203, 170, 113, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .panel-imagen img {
+    width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+  .oculto {
+    display: none;
+  }
+  .btn-like {
+    background: transparent;
+    border: none;
+    color: var(--texto-secundario);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 12px;
+    font-size: 1.7rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, color 0.2s ease;
+  }
+  .btn-like:hover {
+    color: var(--dorado);
+  }
+  .btn-like.activo {
+    color: var(--dorado);
+  }
+  .btn-like.activo .corazon {
+    transform: scale(1.2);
   }
 }
 
